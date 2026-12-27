@@ -56,3 +56,8 @@ Changes take effect when Messenger restarts; it offers to do that when needed.
 - Android refuses a patched Messenger while the original Facebook or Instagram is installed. **Install beside Facebook** in the
   settings app prepares an original Messenger APK that doesn't have this problem; patch that copy.
 - Switching to a patched Messenger means uninstalling the original one. Back up your encrypted chats first.
+
+## Source and problems
+
+The code is at [Loukious/MessengerPlus](https://github.com/Loukious/MessengerPlus). Please report problems in its
+[issues](https://github.com/Loukious/MessengerPlus/issues), with your Messenger version and framework.
