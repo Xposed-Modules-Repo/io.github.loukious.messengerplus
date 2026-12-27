@@ -59,5 +59,5 @@ Changes take effect when Messenger restarts; it offers to do that when needed.
 
 ## Source and problems
 
-The code is at [Loukious/MessengerPlus](https://github.com/Loukious/MessengerPlus). Please report problems in its
+The code is at [Loukious/MessengerPlus](https://github.com/Loukious/MessengerPlus), under GPL-3.0. Please report problems in its
 [issues](https://github.com/Loukious/MessengerPlus/issues), with your Messenger version and framework.
