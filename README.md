@@ -25,9 +25,12 @@ Changes take effect when Messenger restarts; it offers to do that when needed.
 
 **On by default**
 
-- **Ads:** block game ads, friend suggestions in the chat list and Marketplace promotions.
+- **Ads:** block game ads, friend suggestions in the chat list and Marketplace promotions. Reward videos in games count as
+  watched.
 - **Tracking:** block usage logs, crash reports, performance traces, ad attribution, on-device statistics and Google logs, and
   hide the advertising ID.
+- **Links:** remove Facebook's redirect and tracking ids from links you open, copy, share or paste, and open Facebook posts instead
+  of the feed.
 - **Downloads:** save voice messages and stories to `Download/MessengerPlus`.
 - **Media info:** resolution, size, format, codecs and camera details of photos, videos and voice messages.
 - **Hide the Meta AI button.**
@@ -35,11 +38,14 @@ Changes take effect when Messenger restarts; it offers to do that when needed.
 **Off by default**
 
 - **Privacy:** hide your online status, typing, seen, story views and Instants views.
+- **Reopen view-once photos** and videos as often as you like, while Facebook still has them.
 - **Keep unsent messages** (experimental): messages others unsend stay, marked in red with the time.
 - **Original photos and videos:** send them without Messenger's compression, without the location. Photos up to 25 MB, videos
   up to 100 MB.
 - **Raw voice messages:** record without noise suppression, in higher quality.
-- **Interface:** hide the status row, Instants and single tabs, and use classic chat heads instead of bubbles.
+- **Interface:** hide the status row, Instants and single tabs, and use classic chat heads instead of bubbles, with
+  an optional cooldown after you close one.
+- **Open links in your browser** instead of Messenger's.
 - **Internal menu:** open Messenger's hidden staff settings.
 
 ## Good to know
